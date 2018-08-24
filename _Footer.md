@@ -1,0 +1,1 @@
+© 2018 Magi Marinova & Ivona Mircheva
